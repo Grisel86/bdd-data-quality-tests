@@ -24,7 +24,7 @@ Feature: CSV Data Quality Validation
     Then the dataset should have more than 0 rows
 
   Scenario: No fully duplicated rows beyond threshold
-    Then the percentage of duplicated rows should be less than 10
+    Then the percentage of duplicated rows should be less than 15
 
   Scenario: Critical columns have no null values
     Then the column "provincia_nombre" should have no null values

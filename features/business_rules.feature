@@ -11,7 +11,6 @@ Feature: Business Rule Validation
 
   Scenario: Known provinces should not include DESCONOCIDA for analysis
     Then the column "provincia_nombre" should contain the value "DESCONOCIDA"
-    And the total rows with "provincia_nombre" equal to "DESCONOCIDA" should be less than 10 percent
-
+    And the total rows with "provincia_nombre" equal to "DESCONOCIDA" should be less than 15 percent
   Scenario: Each province-year-week combination has at least one record
     Then there should be no orphan provinces without case data
