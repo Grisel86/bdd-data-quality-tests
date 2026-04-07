@@ -1,0 +1,11 @@
+departamento_id,departamento_nombre,provincia_id,provincia_nombre,ano,semanas_epidemiologicas,evento_nombre,grupo_edad_id,grupo_edad_desc,cantidad_casos
+6,CAPITAL,90,Tucuman,2018,1,Dengue,5,de 25 a 34 anos,3
+6,CAPITAL,90,Tucuman,2018,2,Dengue,5,de 25 a 34 anos,5
+6,CAPITAL,90,Tucuman,2018,3,Dengue,6,de 35 a 44 anos,2
+10,Oran,66,Salta,2018,1,Dengue,5,de 25 a 34 anos,8
+10,Oran,66,Salta,2018,2,Dengue,4,de 15 a 19 anos,4
+10,Oran,66,Salta,2018,2,Dengue,4,de 15 a 19 anos,4
+99,DESCONOCIDA,99,DESCONOCIDA,2018,5,Dengue,5,de 25 a 34 anos,1
+6,CAPITAL,90,Tucuman,2018,10,Enfermedad por Virus del Zika,5,de 25 a 34 anos,1
+15,Avellaneda,6,Buenos Aires,2018,8,Dengue,7,de 45 a 64 anos,6
+15,Avellaneda,6,Buenos Aires,2018,8,Dengue,7,,
